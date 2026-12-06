@@ -1,0 +1,10 @@
+Hello World
+Java I/O is all about bytes and characters.
+BufferedReader reads line by line.
+Scanner can parse integers and strings.
+PrintWriter makes output easy.
+The quick brown fox jumps over the lazy dog.
+42 is the answer to everything.
+This file has multiple lines for testing.
+InputStream gives raw bytes.
+InputStreamReader converts bytes to chars.
